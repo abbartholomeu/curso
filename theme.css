@@ -15,3 +15,10 @@ html[data-theme="light"] .feature-list li strong{color:#14213d}
 html[data-theme="light"] .btn:not(.btn-primary):not(.primary):not(.btn-whatsapp){background:#fff;color:var(--text)}
 html[data-theme="light"] .theme-toggle{background:rgba(255,255,255,.92);color:#14213d;box-shadow:0 8px 24px rgba(20,33,61,.16)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.panel:hover,.card:hover{transform:none}}
+/* Correção de contraste no modo claro */
+html[data-theme="light"] .hero-card,html[data-theme="light"] .footer-card,html[data-theme="light"] .profile-card,html[data-theme="light"] .portal-card,html[data-theme="light"] .verbs-card{background:linear-gradient(180deg,#ffffff,#fbfcfe)!important;color:var(--text);border-color:var(--line);box-shadow:0 14px 34px rgba(20,33,61,.10)}
+html[data-theme="light"] .mini-card{background:#f1f5f9!important;color:var(--text);border-color:var(--line)}
+html[data-theme="light"] .mini-card strong,html[data-theme="light"] h1,html[data-theme="light"] h2,html[data-theme="light"] h3{color:#14213d!important}
+html[data-theme="light"] .badge{background:rgba(15,118,110,.12)!important;color:#0f766e!important;border-color:rgba(15,118,110,.25)}
+html[data-theme="light"] .brand-wrap img,html[data-theme="light"] .verbs-card img{background:#f1f5f9!important}
+html[data-theme="light"] .lead,html[data-theme="light"] .topbar,html[data-theme="light"] .footer-card,html[data-theme="light"] .feature-list,html[data-theme="light"] .mini-card span{color:#475569!important}
